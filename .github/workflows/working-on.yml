@@ -42,51 +42,123 @@ jobs:
       # count guard fails the job (leaving README.md untouched) if either
       # marker is missing or duplicated, so a bad edit can never clobber the
       # wrong section.
+      #
+      # Raw repo metadata is not fit to print: forks that were never touched
+      # carry no work, some repos have no description, and the language field
+      # is null for a few. Each is filtered or cleaned here rather than in the
+      # README, so the block stays honest without hand edits.
       - name: Regenerate the working-on block
         env:
           OWNER: ${{ github.repository_owner }}
           TOP_N: "5"
           REPOS_JSON: repos.json
           README: README.md
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
           python3 - <<'PY'
-          import json, os, re, sys
+          import json, os, re, sys, urllib.request
 
           path = os.environ.get("README", "README.md")
           top_n = int(os.environ.get("TOP_N", "5"))
           owner = os.environ["OWNER"]
+          token = os.environ["GH_TOKEN"]
 
           with open(os.environ["REPOS_JSON"], encoding="utf-8") as fh:
               repos = json.load(fh)
 
-          profile = f"{owner}/{owner}"
-          repos = [r for r in repos if r.get("full_name") != profile and not r.get("archived")]
-          repos.sort(key=lambda r: r["pushed_at"], reverse=True)
-          repos = repos[:top_n]
-
-          lines = []
-          for r in repos:
-              name = r["name"]
-              url = r["html_url"]
-              desc = (r.get("description") or "")
-              desc = " ".join(desc.split())
-              if not desc:
-                  desc = "no description"
-              lang = r.get("language") or "Unknown"
-              badge = (
-                  f"https://img.shields.io/github/last-commit/{owner}/{name}"
-                  "?style=flat-square&label=updated"
-              )
-              lines.append(f"- **[{name}]({url})** : {desc} \u00b7 {lang} ![updated]({badge})")
-          block = "\n".join(lines)
-
+          text = open(path, encoding="utf-8").read()
           start = "<!-- WORKING_ON:START -->"
           end = "<!-- WORKING_ON:END -->"
-          text = open(path, encoding="utf-8").read()
           if text.count(start) != 1 or text.count(end) != 1:
               sys.exit(f"expected exactly one {start} and one {end} in {path}")
 
+          # Repos already shown in the featured table keep their single slot.
+          featured = set(re.findall(
+              rf"https://github\.com/{re.escape(owner)}/([\w.-]+)", text.split(start)[0]
+          ))
+
+          def api(url):
+              req = urllib.request.Request(url, headers={
+                  "Authorization": f"Bearer {token}",
+                  "Accept": "application/vnd.github+json",
+                  "User-Agent": "profile-readme-bot",
+              })
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  return json.load(resp)
+
+          def parent_of(repo):
+              """Parent repo of a fork.
+
+              The list endpoint does not return the parent object, so a fork
+              needs one detail fetch to learn what it was forked from.
+              """
+              parent = repo.get("parent")
+              if parent is None:
+                  try:
+                      parent = api(
+                          f"https://api.github.com/repos/{repo['full_name']}"
+                      ).get("parent")
+                  except Exception as exc:
+                      print(f"parent lookup failed for {repo['name']}: {exc}",
+                            file=sys.stderr)
+                      return None
+              return parent
+
+          def has_own_commits(repo):
+              """False only when the fork is provably identical to its parent.
+
+              A compare that errors (detached history, odd branch names) keeps
+              the repo: the failure is not evidence that the fork is untouched.
+              """
+              parent = parent_of(repo)
+              if not parent or not parent.get("full_name"):
+                  return True
+              base_owner = parent["full_name"].split("/")[0]
+              base = f"{base_owner}:{parent.get('default_branch', 'main')}"
+              head = f"{owner}:{repo.get('default_branch', 'main')}"
+              url = (
+                  f"https://api.github.com/repos/{repo['full_name']}"
+                  f"/compare/{base}...{head}"
+              )
+              try:
+                  ahead = int(api(url).get("ahead_by", 0))
+              except Exception as exc:
+                  print(f"compare failed for {repo['name']}: {exc}", file=sys.stderr)
+                  return True
+              return ahead > 0
+
+          profile = f"{owner}/{owner}"
+          repos = [
+              r for r in repos
+              if r.get("full_name") != profile and not r.get("archived")
+          ]
+          repos.sort(key=lambda r: r["pushed_at"], reverse=True)
+
+          picked = []
+          for r in repos:
+              if len(picked) >= top_n:
+                  break
+              if r["name"] in featured:
+                  continue
+              desc = " ".join((r.get("description") or "").split())
+              if not desc:
+                  continue
+              if r.get("fork") and not has_own_commits(r):
+                  continue
+              desc = desc[0].upper() + desc[1:]
+              lang = r.get("language")
+              suffix = f" \u00b7 {lang}" if lang else ""
+              badge = (
+                  f"https://img.shields.io/github/last-commit/{owner}/{r['name']}"
+                  "?style=flat-square&label=updated"
+              )
+              picked.append(
+                  f"- **[{r['name']}]({r['html_url']})** : {desc}{suffix} "
+                  f"![updated]({badge})"
+              )
+
+          block = "\n".join(picked)
           pattern = re.escape(start) + r".*?" + re.escape(end)
           new, n = re.subn(pattern, start + "\n" + block + "\n" + end, text, flags=re.DOTALL)
           if n != 1:
@@ -95,7 +167,7 @@ jobs:
               print("no change")
           else:
               open(path, "w", encoding="utf-8").write(new)
-              print(f"updated {len(repos)} entries")
+              print(f"updated {len(picked)} entries")
           PY
 
       - name: Commit if changed

@@ -1,4 +1,4 @@
-![GeneralKaos666's GitHub Banner](https://raw.githubusercontent.com/GeneralKaos666/GeneralKaos666/main/GeneralKaos666-readme-banner.png)
+![GeneralKaos666's GitHub Banner](./GeneralKaos666-readme-banner.png)
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=600&lines=Android+%26+Mobile+App+Developer;KDE+Plasma+Desktop+Themer;Terminal+%26+Shell+Enthusiast;Git+%26+Open+Source+Builder" alt="Android & Mobile App Developer, KDE Plasma Desktop Themer, Terminal & Shell Enthusiast, Git & Open Source Builder" />
@@ -10,11 +10,11 @@
   <img src="https://img.shields.io/badge/STATUS-BUILDING-FF2E97?style=for-the-badge&logo=statuspage&logoColor=black" alt="Status: building" />
 </p>
 
-> Android apps in Kotlin and Compose. KDE Plasma themes in QML. Built on Termux, no root.
+> Android apps in Kotlin and Compose, Flutter builds rehosted for Termux. KDE Plasma 6 themes in QML. Built on Termux, no root.
 
 ---
 
-### `01 // ABOUT`
+## `01 // ABOUT`
 
 ```console
 ┌──(kaos㉿termux)-[~]
@@ -35,9 +35,9 @@ up since 2024 · 72 public repos
 
 ---
 
-### `02 // TECH_STACK`
+## `02 // TECH_STACK`
 
-#### `// ANDROID_MOBILE`
+### `// ANDROID_MOBILE`
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-B026FF?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-FF2E97?style=for-the-badge&logo=flutter&logoColor=black)
 ![Dart](https://img.shields.io/badge/Dart-00E5FF?style=for-the-badge&logo=dart&logoColor=black)
@@ -45,7 +45,7 @@ up since 2024 · 72 public repos
 ![Gradle](https://img.shields.io/badge/Gradle-00E5FF?style=for-the-badge&logo=gradle&logoColor=black)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-7C3AED?style=for-the-badge&logo=androidstudio&logoColor=white)
 
-#### `// LANGUAGES`
+### `// LANGUAGES`
 ![Kotlin](https://img.shields.io/badge/Kotlin-B026FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![QML](https://img.shields.io/badge/QML-00E5FF?style=for-the-badge&logo=qt&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-FF2E97?style=for-the-badge&logo=cplusplus&logoColor=black)
@@ -58,7 +58,7 @@ up since 2024 · 72 public repos
 ![Zsh](https://img.shields.io/badge/Zsh-B026FF?style=for-the-badge&logo=zsh&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-FF2E97?style=for-the-badge&logo=git&logoColor=black)
 
-#### `// TOOLS_PLATFORMS`
+### `// TOOLS_PLATFORMS`
 ![Neovim](https://img.shields.io/badge/Neovim-00E5FF?style=for-the-badge&logo=neovim&logoColor=black)
 ![KDE Plasma](https://img.shields.io/badge/KDE%20Plasma-B026FF?style=for-the-badge&logo=kde&logoColor=white)
 ![Termux](https://img.shields.io/badge/Termux-7C3AED?style=for-the-badge&logo=android&logoColor=white)
@@ -68,61 +68,68 @@ up since 2024 · 72 public repos
 
 ---
 
-### `03 // FEATURED_PROJECTS`
+## `03 // FEATURED_PROJECTS`
 
 | # | Project | What it does | Stack | Stars |
 | :-: | :--- | :--- | :---: | :---: |
-| 1 | **[flutter-for-termux](https://github.com/GeneralKaos666/flutter-for-termux)** | Run Flutter on Termux, stable channel · fork of [yamsergey/yamsergey.termux.flutter](https://github.com/yamsergey/yamsergey.termux.flutter) | Shell | ![stars](https://img.shields.io/github/stars/GeneralKaos666/flutter-for-termux?style=flat-square) |
-| 2 | **[androidstudio-for-termux](https://github.com/GeneralKaos666/androidstudio-for-termux)** | Android Studio tooling that runs on-device in Termux | Shell | ![stars](https://img.shields.io/github/stars/GeneralKaos666/androidstudio-for-termux?style=flat-square) |
-| 3 | **[SetEditPlus](https://github.com/GeneralKaos666/SetEditPlus)** | Maintained, buildable SetEdit · fork of [kerneldroid/SetEditPlus](https://github.com/kerneldroid/SetEditPlus) | Kotlin | ![stars](https://img.shields.io/github/stars/GeneralKaos666/SetEditPlus?style=flat-square) |
-| 4 | **[OmniRoute](https://github.com/GeneralKaos666/OmniRoute)** | Free AI gateway: one endpoint, 160+ providers, MCP and A2A · fork of [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) | TypeScript | ![stars](https://img.shields.io/github/stars/GeneralKaos666/OmniRoute?style=flat-square) |
-| 5 | **[VidSync](https://github.com/GeneralKaos666/VidSync)** | Download video from a link · fork of [itsvks19/VidSync](https://github.com/itsvks19/VidSync) | Kotlin | ![stars](https://img.shields.io/github/stars/GeneralKaos666/VidSync?style=flat-square) |
-| 6 | **[pdx-bus-tracker](https://github.com/GeneralKaos666/pdx-bus-tracker)** | TriMet arrivals for Android | Kotlin | ![stars](https://img.shields.io/github/stars/GeneralKaos666/pdx-bus-tracker?style=flat-square) |
-| 7 | **[ghost-rain](https://github.com/GeneralKaos666/ghost-rain)** | Matrix rain wallpaper with a system HUD | Kotlin | ![stars](https://img.shields.io/github/stars/GeneralKaos666/ghost-rain?style=flat-square) |
-| 8 | **[termux-adb](https://github.com/GeneralKaos666/termux-adb)** | ADB and Fastboot in Termux, no root · fork of [rianprei/termux-adb](https://github.com/rianprei/termux-adb) | Shell | ![stars](https://img.shields.io/github/stars/GeneralKaos666/termux-adb?style=flat-square) |
+| 1 | **[flutter-for-termux](https://github.com/GeneralKaos666/flutter-for-termux)** | Run Flutter on Termux, stable channel · fork of [yamsergey/yamsergey.termux.flutter](https://github.com/yamsergey/yamsergey.termux.flutter), builds Flutter 3.50.1 | Python | ![flutter-for-termux stars](https://img.shields.io/github/stars/GeneralKaos666/flutter-for-termux?style=flat-square) |
+| 2 | **[androidstudio-for-termux](https://github.com/GeneralKaos666/androidstudio-for-termux)** | Android Studio tooling that runs on-device in Termux | Shell | ![androidstudio-for-termux stars](https://img.shields.io/github/stars/GeneralKaos666/androidstudio-for-termux?style=flat-square) |
+| 3 | **[SetEditPlus](https://github.com/GeneralKaos666/SetEditPlus)** | Buildable SetEdit · fork of [kerneldroid/SetEditPlus](https://github.com/kerneldroid/SetEditPlus), 3 commits ahead | Kotlin | ![SetEditPlus stars](https://img.shields.io/github/stars/GeneralKaos666/SetEditPlus?style=flat-square) |
+| 4 | **[OmniRoute](https://github.com/GeneralKaos666/OmniRoute)** | Free AI gateway: one endpoint, MCP and A2A · fork of [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute), 5 commits ahead, now far behind upstream | TypeScript | ![OmniRoute stars](https://img.shields.io/github/stars/GeneralKaos666/OmniRoute?style=flat-square) |
+| 5 | **[VidSync](https://github.com/GeneralKaos666/VidSync)** | Download video from a link · fork of [itsvks19/VidSync](https://github.com/itsvks19/VidSync), 3 commits ahead | Kotlin | ![VidSync stars](https://img.shields.io/github/stars/GeneralKaos666/VidSync?style=flat-square) |
+| 6 | **[pdx-bus-tracker](https://github.com/GeneralKaos666/pdx-bus-tracker)** | TriMet arrivals for Android | Kotlin | ![pdx-bus-tracker stars](https://img.shields.io/github/stars/GeneralKaos666/pdx-bus-tracker?style=flat-square) |
+| 7 | **[ghost-rain](https://github.com/GeneralKaos666/ghost-rain)** | Matrix rain wallpaper with a system HUD | Kotlin | ![ghost-rain stars](https://img.shields.io/github/stars/GeneralKaos666/ghost-rain?style=flat-square) |
+| 8 | **[termux-adb](https://github.com/GeneralKaos666/termux-adb)** | ADB and Fastboot in Termux, no root · fork of [rianprei/termux-adb](https://github.com/rianprei/termux-adb), 8 commits ahead | Shell | ![termux-adb stars](https://img.shields.io/github/stars/GeneralKaos666/termux-adb?style=flat-square) |
+| 9 | **[termux-aerotheme-plasma](https://github.com/GeneralKaos666/termux-aerotheme-plasma)** | Windows 7 Aero for KDE Plasma 6, running natively on Android | QML | ![termux-aerotheme-plasma stars](https://img.shields.io/github/stars/GeneralKaos666/termux-aerotheme-plasma?style=flat-square) |
 
 ---
 
-### `04 // CURRENTLY_WORKING_ON`
+## `04 // CURRENTLY_WORKING_ON`
 
 <!-- WORKING_ON:START -->
-- **[GitComet](https://github.com/GeneralKaos666/GitComet)** : GitComet is fastest open source user interface for GIT workflows · Unknown ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/GitComet?style=flat-square&label=updated)
 - **[opencode-android](https://github.com/GeneralKaos666/opencode-android)** : Native OpenCode v2 builds for Termux — installs as opencode2, updates via pkg · Shell ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/opencode-android?style=flat-square&label=updated)
-- **[pdx-bus-tracker](https://github.com/GeneralKaos666/pdx-bus-tracker)** : portland's trimet tracking in a android app · Kotlin ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/pdx-bus-tracker?style=flat-square&label=updated)
 - **[flutter-for-termux-beta](https://github.com/GeneralKaos666/flutter-for-termux-beta)** : Run Flutter on Termux! (Flutter Channel Main) · Python ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/flutter-for-termux-beta?style=flat-square&label=updated)
-- **[termux-sync-rust](https://github.com/GeneralKaos666/termux-sync-rust)** : no description · Rust ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/termux-sync-rust?style=flat-square&label=updated)
+- **[termux-apt-repo](https://github.com/GeneralKaos666/termux-apt-repo)** : My personal apt repo for termux · Python ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/termux-apt-repo?style=flat-square&label=updated)
+- **[octocanvas](https://github.com/GeneralKaos666/octocanvas)** : A web app that creates GitHub-themed collectibles from GitHub profiles · TypeScript ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/octocanvas?style=flat-square&label=updated)
+- **[kwi](https://github.com/GeneralKaos666/kwi)** : Modern and fast terminal for KDE Plasma and other desktops ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/kwi?style=flat-square&label=updated)
 <!-- WORKING_ON:END -->
-<sub>featured = hand-picked pins · working_on = recently touched · badges pull live</sub>
+<sub>featured = hand-picked pins; fork rows credit upstream and count commits ahead · working_on = recently pushed, untouched forks excluded · badges pull live</sub>
 
 ---
 
-### `05 // STATS`
+## `05 // STATS`
 
 <p align="center">
   <a href="https://github.com/GeneralKaos666">
-    <img src="https://github-stats-extended.vercel.app/api?username=GeneralKaos666&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&title_color=A855F7&icon_color=FF2E97&text_color=c9d1d9&bg_color=0D1117" alt="GeneralKaos666's GitHub stats" width="48%" />
+    <img src="https://github-stats-extended.vercel.app/api?username=GeneralKaos666&show_icons=true&theme=default&hide_border=true&rank_icon=github&title_color=A855F7&icon_color=FF2E97&text_color=24292f&bg_color=ffffff#gh-light-mode-only" alt="GeneralKaos666's GitHub stats" width="48%" />
+    <img src="https://github-stats-extended.vercel.app/api?username=GeneralKaos666&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&title_color=A855F7&icon_color=FF2E97&text_color=c9d1d9&bg_color=0D1117#gh-dark-mode-only" alt="GeneralKaos666's GitHub stats" width="48%" />
   </a>
   <a href="https://github.com/GeneralKaos666">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=GeneralKaos666&layout=compact&theme=github_dark&hide_border=true&langs_count=8&title_color=A855F7&text_color=c9d1d9&bg_color=0D1117" alt="Top Languages" width="48%" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=GeneralKaos666&layout=compact&theme=default&hide_border=true&langs_count=8&title_color=A855F7&text_color=24292f&bg_color=ffffff#gh-light-mode-only" alt="Top Languages" width="48%" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=GeneralKaos666&layout=compact&theme=github_dark&hide_border=true&langs_count=8&title_color=A855F7&text_color=c9d1d9&bg_color=0D1117#gh-dark-mode-only" alt="Top Languages" width="48%" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=GeneralKaos666&hide_border=true&background=0D1117&ring=B026FF&fire=FF2E97&currStreakNum=00E5FF&currStreakLabel=A855F7&sideNums=c9d1d9&sideLabels=A855F7&dates=8b949e" alt="GitHub Streak" width="97%" />
+  <img src="https://streak-stats.demolab.com/?user=GeneralKaos666&hide_border=true&background=ffffff&ring=B026FF&fire=FF2E97&currStreakNum=7C3AED&currStreakLabel=A855F7&sideNums=24292f&sideLabels=A855F7&dates=57606a#gh-light-mode-only" alt="GitHub Streak" width="97%" />
+  <img src="https://streak-stats.demolab.com/?user=GeneralKaos666&hide_border=true&background=0D1117&ring=B026FF&fire=FF2E97&currStreakNum=00E5FF&currStreakLabel=A855F7&sideNums=c9d1d9&sideLabels=A855F7&dates=8b949e#gh-dark-mode-only" alt="GitHub Streak" width="97%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GeneralKaos666&theme=github_dark" alt="Contribution and language summary" width="97%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GeneralKaos666&theme=default#gh-light-mode-only" alt="Contribution and language summary" width="97%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GeneralKaos666&theme=github_dark#gh-dark-mode-only" alt="Contribution and language summary" width="97%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GeneralKaos666&theme=github_dark" alt="Repositories per language" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=GeneralKaos666&theme=github_dark&utcOffset=-7" alt="Productive time of day" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GeneralKaos666&theme=default#gh-light-mode-only" alt="Repositories per language" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GeneralKaos666&theme=github_dark#gh-dark-mode-only" alt="Repositories per language" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=GeneralKaos666&theme=default&utcOffset=-8#gh-light-mode-only" alt="Productive time of day" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=GeneralKaos666&theme=github_dark&utcOffset=-8#gh-dark-mode-only" alt="Productive time of day" width="48%" />
 </p>
 
 ---
 
-### `06 // CONTRIBUTIONS`
+## `06 // CONTRIBUTIONS`
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/GeneralKaos666/GeneralKaos666/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="Contribution snake animation (dark)" width="100%" />
