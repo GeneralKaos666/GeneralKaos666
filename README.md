@@ -1,4 +1,6 @@
-![GeneralKaos666's GitHub Banner](./GeneralKaos666-readme-banner.png)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7C3AED,100:FF2E97&height=210&section=header&text=GeneralKaos666&fontSize=68&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=Android%20%C2%B7%20Kotlin%20%C2%B7%20Compose%20%C2%B7%20Plasma&descAlignY=62&descSize=18" alt="GeneralKaos666" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=600&lines=Android+%26+Mobile+App+Developer;KDE+Plasma+Desktop+Themer;Terminal+%26+Shell+Enthusiast;Git+%26+Open+Source+Builder" alt="Android & Mobile App Developer, KDE Plasma Desktop Themer, Terminal & Shell Enthusiast, Git & Open Source Builder" />
