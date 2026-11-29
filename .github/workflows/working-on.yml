@@ -50,7 +50,7 @@ jobs:
       - name: Regenerate the working-on block
         env:
           OWNER: ${{ github.repository_owner }}
-          TOP_N: "5"
+          TOP_N: "3"
           REPOS_JSON: repos.json
           README: README.md
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
