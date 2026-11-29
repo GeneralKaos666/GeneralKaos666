@@ -34,7 +34,7 @@ ship it, then polish it
 
 ┌──(kaos㉿termux)-[~]
 └─$ uptime
-up since 2024 · 72 public repos
+up since 2024 · 71 public repos
 ```
 
 ---
