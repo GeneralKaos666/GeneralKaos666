@@ -73,9 +73,9 @@ Forks keep upstream credit. The own commits column counts work ahead of upstream
 Small local tools: Termux packaging, Flutter builds, and one Git GUI.
 
 <!-- WORKING_ON:START -->
-- **[opencode-android](https://github.com/GeneralKaos666/opencode-android)** : Native OpenCode v2 builds for Termux — installs as opencode2, updates via pkg · Shell ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/opencode-android?style=flat-square&label=updated)
-- **[flutter-for-termux-beta](https://github.com/GeneralKaos666/flutter-for-termux-beta)** : Run Flutter on Termux! (Flutter Channel Main) · Python ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/flutter-for-termux-beta?style=flat-square&label=updated)
 - **[termux-apt-repo](https://github.com/GeneralKaos666/termux-apt-repo)** : My personal apt repo for termux · Python ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/termux-apt-repo?style=flat-square&label=updated)
+- **[opencode-android](https://github.com/GeneralKaos666/opencode-android)** : Native OpenCode v2 builds for Termux — installs as opencode2, updates via pkg · Shell ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/opencode-android?style=flat-square&label=updated)
+- **[GeneralKaos666.github.io](https://github.com/GeneralKaos666/GeneralKaos666.github.io)** : Cyberpunk neon landing page for GeneralKaos666 — projects, stack, and contact. · HTML ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/GeneralKaos666.github.io?style=flat-square&label=updated)
 <!-- WORKING_ON:END -->
 <sub>recently pushed, untouched forks and description-less repos excluded · badges pull live</sub>
 
