@@ -73,9 +73,9 @@ Forks keep upstream credit. The own commits column counts work ahead of upstream
 Small local tools: Termux packaging, Flutter builds, and one Git GUI.
 
 <!-- WORKING_ON:START -->
-- **[corvene](https://github.com/GeneralKaos666/corvene)** : Native GitHub Desktop clone in Rust (GPUI + gitoxide) · Rust ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/corvene?style=flat-square&label=updated)
+- **[termux-apt-repo](https://github.com/GeneralKaos666/termux-apt-repo)** : My personal apt repo for termux · Python ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/termux-apt-repo?style=flat-square&label=updated)
 - **[opencode-android](https://github.com/GeneralKaos666/opencode-android)** : Native OpenCode v2 builds for Termux — installs as opencode2, updates via pkg · Shell ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/opencode-android?style=flat-square&label=updated)
-- **[octocanvas](https://github.com/GeneralKaos666/octocanvas)** : A web app that creates GitHub-themed collectibles from GitHub profiles · TypeScript ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/octocanvas?style=flat-square&label=updated)
+- **[corvene](https://github.com/GeneralKaos666/corvene)** : Native GitHub Desktop clone in Rust (GPUI + gitoxide) · Rust ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/corvene?style=flat-square&label=updated)
 <!-- WORKING_ON:END -->
 <sub>recently pushed, untouched forks and description-less repos excluded · badges pull live</sub>
 
