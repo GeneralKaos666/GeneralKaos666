@@ -74,8 +74,8 @@ Small local tools: Termux packaging, Flutter builds, and one Git GUI.
 
 <!-- WORKING_ON:START -->
 - **[termux-app](https://github.com/GeneralKaos666/termux-app)** : Termux - a terminal emulator application for Android OS extendible by variety of packages. · Kotlin ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/termux-app?style=flat-square&label=updated)
+- **[klassy-for-termux](https://github.com/GeneralKaos666/klassy-for-termux)** : Klassy offers highly customizable theming for the KDE Plasma desktop. · C++ ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/klassy-for-termux?style=flat-square&label=updated)
 - **[opencode-android](https://github.com/GeneralKaos666/opencode-android)** : Native OpenCode builds for Termux — installs as opencode, updates via pkg · Shell ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/opencode-android?style=flat-square&label=updated)
-- **[flutter-for-termux-beta](https://github.com/GeneralKaos666/flutter-for-termux-beta)** : Run Flutter on Termux! (Flutter Channel Main) · Python ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/flutter-for-termux-beta?style=flat-square&label=updated)
 <!-- WORKING_ON:END -->
 <sub>recently pushed, untouched forks and description-less repos excluded · badges pull live</sub>
 
