@@ -73,8 +73,8 @@ Forks keep upstream credit. The own commits column counts work ahead of upstream
 Small local tools: Termux packaging, Flutter builds, and one Git GUI.
 
 <!-- WORKING_ON:START -->
-- **[termux-app](https://github.com/GeneralKaos666/termux-app)** : Termux - a terminal emulator application for Android OS extendible by variety of packages. · Kotlin ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/termux-app?style=flat-square&label=updated)
 - **[opencode-android](https://github.com/GeneralKaos666/opencode-android)** : Native OpenCode builds for Termux — installs as opencode, updates via pkg · Shell ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/opencode-android?style=flat-square&label=updated)
+- **[termux-app](https://github.com/GeneralKaos666/termux-app)** : Termux - a terminal emulator application for Android OS extendible by variety of packages. · Kotlin ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/termux-app?style=flat-square&label=updated)
 - **[corvene](https://github.com/GeneralKaos666/corvene)** : Native GitHub Desktop clone in Rust (GPUI + gitoxide) · Rust ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/corvene?style=flat-square&label=updated)
 <!-- WORKING_ON:END -->
 <sub>recently pushed, untouched forks and description-less repos excluded · badges pull live</sub>
