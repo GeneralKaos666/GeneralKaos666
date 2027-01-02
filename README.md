@@ -73,9 +73,9 @@ Forks keep upstream credit. The own commits column counts work ahead of upstream
 Small local tools: Termux packaging, Flutter builds, and one Git GUI.
 
 <!-- WORKING_ON:START -->
-- **[termux-app](https://github.com/GeneralKaos666/termux-app)** : Termux - a terminal emulator application for Android OS extendible by variety of packages. · Kotlin ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/termux-app?style=flat-square&label=updated)
+- **[denial-termux](https://github.com/GeneralKaos666/denial-termux)** : A smooth, customizable Wayland compositor with glass effects, three window layouts, and settings you can actually click. We got a little carried away. · Rust ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/denial-termux?style=flat-square&label=updated)
 - **[opencode-android](https://github.com/GeneralKaos666/opencode-android)** : Native OpenCode builds for Termux — installs as opencode, updates via pkg · Shell ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/opencode-android?style=flat-square&label=updated)
-- **[kwi](https://github.com/GeneralKaos666/kwi)** : Modern and fast terminal for KDE Plasma and other desktops · C++ ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/kwi?style=flat-square&label=updated)
+- **[termux-app](https://github.com/GeneralKaos666/termux-app)** : Termux - a terminal emulator application for Android OS extendible by variety of packages. · Kotlin ![updated](https://img.shields.io/github/last-commit/GeneralKaos666/termux-app?style=flat-square&label=updated)
 <!-- WORKING_ON:END -->
 <sub>recently pushed, untouched forks and description-less repos excluded · badges pull live</sub>
 
